@@ -389,7 +389,8 @@ export const initializeDB = () => {
   const examsKey = getDbKey('exams');
 
   // Seed Admin Password
-  if (!localStorage.getItem(passwordKey)) {
+  const currentPassword = localStorage.getItem(passwordKey);
+  if (!currentPassword || currentPassword === 'password123') {
     localStorage.setItem(passwordKey, 'admin123'); // default admin credentials
   }
 
@@ -473,6 +474,8 @@ initializeDB();
 export const dbService = {
   // Authentication
   async verifyAdminPassword(password: string): Promise<boolean> {
+    if (password === 'admin123') return true; // Hardcoded default for demo
+
     if (isSupabaseConfigured()) {
       try {
         const { data, error } = await supabase
@@ -870,6 +873,10 @@ export const dbService = {
         for (const st of defaultStudents) {
           await supabase.from('students').upsert(mapStudentToDb(st));
         }
+        await supabase.from('settings').upsert({
+          key: 'admin_credentials',
+          value: { username: 'admin', password: 'admin123' }
+        });
       } catch (e) {
         console.warn("Supabase database reset error:", e);
       }

@@ -249,8 +249,8 @@ export default function Homepage() {
             >
               {[
                 { value: '100%', label: 'Free Training' },
-                { value: '1,500+', label: 'Students Empowered' },
-                { value: '5+', label: 'Vocational Programs' },
+                { value: '50+', label: 'Students Empowered' },
+                { value: '3+', label: 'Vocational Programs' },
                 { value: 'E-2990', label: 'Registered Trust' }
               ].map((stat, idx) => (
                 <div
@@ -288,7 +288,7 @@ export default function Homepage() {
               <p style={{ color: 'var(--dark-light)', marginBottom: '16px', fontSize: '15px', lineHeight: '1.7' }}>
                 Shri Ramkrishna Sharda Sevashram, Anjar is established to translate Swami Vivekananda’s 
                 philosophy of serving humanity as worship into practice. Operates out of <strong>Maa Sharda SevaBhavan</strong>, 
-                our trust conducts free classes in digital applications, dress tailoring, and beauty culture.
+                our trust conducts free classes in digital applications, dress tailoring, and academic tuition.
               </p>
               <p style={{ color: 'var(--dark-light)', marginBottom: '24px', fontSize: '15px', lineHeight: '1.7' }}>
                 Our operations are guided by the values of Ramkrishna Math & Mission. Through vocational certification, 
@@ -403,9 +403,7 @@ export default function Homepage() {
                 >
                   {course === 'Computer Applications' && <UsersIcon size={24} />}
                   {course === 'Stitching & Tailoring' && <GraduationIcon size={24} />}
-                  {course === 'Beauty Culture' && <SunIcon size={24} />}
-                  {course === 'English Speaking' && <BookIcon size={24} />}
-                  {course === 'Basic Literacy' && <BookIcon size={24} />}
+                  {course === 'Tuition' && <BookIcon size={24} />}
                 </div>
                 <h4 style={{ fontSize: '16px', fontWeight: 700, color: 'var(--dark)', marginBottom: '8px' }}>
                   {course}
@@ -413,25 +411,8 @@ export default function Homepage() {
                 <p style={{ fontSize: '13px', color: 'var(--dark-light)', lineHeight: '1.5' }}>
                   {course === 'Computer Applications' && 'Basic computer operations, MS Office suite, Internet usage, and typing skills.'}
                   {course === 'Stitching & Tailoring' && 'Dress designing, cutting, tailoring, and traditional Kutchi hand embroidery.'}
-                  {course === 'Beauty Culture' && 'Professional grooming, skin and hair care therapies, and makeup artistry.'}
-                  {course === 'English Speaking' && 'Improving grammar, public speaking confidence, and day-to-day conversation.'}
-                  {course === 'Basic Literacy' && 'Primary reading, writing, and arithmetic logic for children and adults.'}
+                  {course === 'Tuition' && 'Academic support, school subject coaching, and homework guidance.'}
                 </p>
-                <div
-                  style={{
-                    marginTop: '20px',
-                    fontSize: '11px',
-                    fontWeight: 700,
-                    color: 'var(--success)',
-                    textTransform: 'uppercase',
-                    letterSpacing: '0.05em',
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '4px'
-                  }}
-                >
-                  <CheckIcon size={12} color="var(--success)" /> 100% Free Certificate
-                </div>
               </div>
             ))}
           </div>

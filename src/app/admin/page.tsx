@@ -197,10 +197,6 @@ export default function AdminLogin() {
             )}
           </button>
         </form>
-
-        <div style={{ marginTop: '24px', fontSize: '11px', color: 'var(--dark-lighter)' }}>
-          For demo purposes: User = <b>admin</b> | Password = <b>admin123</b>
-        </div>
       </div>
     </div>
   );

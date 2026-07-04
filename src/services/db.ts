@@ -111,7 +111,7 @@ const defaultStudents: Student[] = [
     joiningDate: "2026-02-01",
     remarks: "Wants to improve English speaking for job interviews.",
     photo: getPlaceholderSvg('male'),
-    course: "English Speaking",
+    course: "Tuition",
     status: "Active"
   },
   {
@@ -159,7 +159,7 @@ const defaultStudents: Student[] = [
     joiningDate: "2026-03-01",
     remarks: "Highly motivated to learn reading and writing.",
     photo: getPlaceholderSvg('male'),
-    course: "Basic Literacy",
+    course: "Tuition",
     status: "Active"
   },
   {
@@ -175,7 +175,7 @@ const defaultStudents: Student[] = [
     joiningDate: "2026-02-10",
     remarks: "Keen interest in skin and hair care training.",
     photo: getPlaceholderSvg('female'),
-    course: "Beauty Culture",
+    course: "Stitching & Tailoring",
     status: "Active"
   },
   {
@@ -390,7 +390,7 @@ export const initializeDB = () => {
 
   // Seed Admin Password
   if (!localStorage.getItem(passwordKey)) {
-    localStorage.setItem(passwordKey, 'password123'); // default admin credentials
+    localStorage.setItem(passwordKey, 'admin123'); // default admin credentials
   }
 
   // Seed Students
@@ -441,7 +441,7 @@ export const initializeDB = () => {
         studentName: s.name,
         examTitle: "First Terminal Exam",
         course: s.course,
-        subject: s.course === "Computer Applications" ? "Basic Computing" : s.course === "Stitching & Tailoring" ? "Pattern Design" : s.course === "Beauty Culture" ? "Therapy Basics" : "Reading & Writing",
+        subject: s.course === "Computer Applications" ? "Basic Computing" : s.course === "Stitching & Tailoring" ? "Pattern Design" : "Reading & Writing",
         marksObtained: marks1,
         totalMarks: 100,
         examDate: "2026-03-20",
@@ -454,7 +454,7 @@ export const initializeDB = () => {
         studentName: s.name,
         examTitle: "Second Terminal Exam",
         course: s.course,
-        subject: s.course === "Computer Applications" ? "MS Office Practical" : s.course === "Stitching & Tailoring" ? "Tailoring Practical" : s.course === "Beauty Culture" ? "Hair/Skin Styling" : "Elementary Mathematics",
+        subject: s.course === "Computer Applications" ? "MS Office Practical" : s.course === "Stitching & Tailoring" ? "Tailoring Practical" : "Elementary Mathematics",
         marksObtained: marks2,
         totalMarks: 100,
         examDate: "2026-05-18",

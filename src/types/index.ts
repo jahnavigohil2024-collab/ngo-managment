@@ -67,9 +67,7 @@ export interface SystemStats {
 export const COURSES = [
   "Computer Applications",
   "Stitching & Tailoring",
-  "Beauty Culture",
-  "English Speaking",
-  "Basic Literacy"
+  "Tuition"
 ];
 
 export const EVENT_CATEGORIES = [
